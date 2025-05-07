@@ -1,4 +1,4 @@
-MIT License
+MIT License by Psychiatrist Richard Madriñan Valeroso,LMT,MD
 
 Copyright (c) 2015 - present Microsoft Corporation
 
