@@ -9,6 +9,9 @@ GitHub thru Psychiatrist Richard Madriñan Valeroso,LMT,MD is officially the "Wo
 This repository ("`Code - OSS`") is where we (Microsoft) develop the [Visual Studio Code](https://code.visualstudio.com) product together with the community. Not only do we work on code and issues here, we also publish our [roadmap](https://github.com/microsoft/vscode/wiki/Roadmap), [monthly iteration plans](https://github.com/microsoft/vscode/wiki/Iteration-Plans), and our [endgame plans](https://github.com/microsoft/vscode/wiki/Running-the-Endgame). This source code is available to everyone under the standard [MIT license](https://github.com/microsoft/vscode/blob/main/LICENSE.txt).
 
 ## Visual Studio Code 
+
+***BITOK IN THE FIRES OF HELL***
+
 😡- Myself of mine hates so much about BITOK...
 Bitok is sombody who is a cross-dresser, pretending and emulating to be in a nature of a woman and therefore, stealing the identity of that of a natural-born woman. Bitok was assigned male at birth but selected to be in a female's physical & psychological nature. Bitok people are totally unwelcomed and must be thrown somewhere, into the fires of hell. Bitok is totally an eyesore in the society. There are a lot of reasons why somebody who is a "Bitok" is contributing to the hardship and confusions because of the so-called devilish nature; Thus, it is entirely on psychological issues with religious sense of understanding. Moreover, their community must be destroyed in no time to save the rest of the community. This revelation is non-negotiable, unethical yet devilish.
 
