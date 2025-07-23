@@ -16,7 +16,7 @@ Bitok is sombody who is a cross-dresser, pretending and emulating to be in a nat
 
 ## FUCKING DRUMS IN THE FIRES OF HELL 🛢️
 
-Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors every whole time and I make those False Saints be dethroned from Sainthood with the likes of Jude, Paul, Reymond, Jonathan and Apolinario. 
+Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors everytime and I make those False people suffer with eternal fire with the likes of Jude, Paul, Reymond, Jonathan and Apolinario. 
 * 🛢️All Jude (correct spelling only) is false in one way or the other and/or in many ways!
 * 🛢️All Paul and Pablo (correct spelling) who have become saints or ordinary people in history were having issues on many ways. Thus, all people with Paul is subject to public scrutiny for several reasons and must be given appropriate actions and punishments for the actions they've done on particular matter or issues.
 * 🛢️All People bearing the name Reymond (correct spelling) has sick mindsetting capacity, lunatic personality that can't be cured by self-medications due to personal and societal involvements and as a result they have been powered by greed and false decisions. Thereby, he is almost worst in all areas of their journey. Self-descipline may not help and not a guarantee.
