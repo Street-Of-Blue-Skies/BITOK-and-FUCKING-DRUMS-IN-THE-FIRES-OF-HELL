@@ -23,7 +23,7 @@ Myself of mine has been eating breakfast, lunch, supper and in between breaks wi
 * 🛢️All people in the Universe with a name bearing "Jonathan" has a false charisma and they tend to overdo everything for them to get liked. In the end, they are genuine losers.
 * 🛢️All people in the Universe with a name bearing "Apolinario" has mango-quality features. It means they are users of all kinds and they use people and machinery to their advantage in a very illegal and dangerous way. 
 
-Myself of mine is gonna be updating under the sun on fun fucking drums because all clocks that meet the eyes reflect to Myself of mine. Please note that all written information here is based on my expertise coupled with my studies on particular subjects and they may not be in accordance with other sources for I take full responsibility for all actions and all data that were input here and that I am betting my entire life, soul and spirit and myself of mine is ALL IN... 🎗️
+Myself of mine is gonna be updating under the sun on fucking drums because all clocks that meet the eyes reflect to Myself of mine. Please note that all written information here is based on my expertise coupled with my studies on particular subjects and they may not be in accordance with other sources for I take full responsibility for all actions and all data that were input here and that I am betting my entire life, soul and spirit and myself of mine is ALL IN... 🎗️
 
 ## VISUAL STUDIO CODE
 
