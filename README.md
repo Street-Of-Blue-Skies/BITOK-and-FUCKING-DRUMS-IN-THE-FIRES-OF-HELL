@@ -16,7 +16,7 @@ Bitok is sombody who is a cross-dresser, pretending and emulating to be in a nat
 
 ## FUCKING DRUMS IN THE FIRES OF HELL 🛢️
 
-Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors every whole time and I make those False Saints be dethroned from Sainthood with the likes of Jude, Judas, Hudas, Paul, Raymond, Raymund, Reymond, Mark, Jonathan, John, Gerald, Vic, Diego and Mabini. 
+Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors every whole time and I make those False Saints be dethroned from Sainthood with the likes of Jude, Judas, Hudas, Paul, Raymond, Raymund, Reymond, Mark, Jonathan, John, Gerald and Mabini. 
 * 🛢️Was Saint Jude a True Saint? The answer is: NO, All Jude, Judas and Hudas (correct spelling only) is false in one way or the other and/or in many ways!
 * 🛢️All Paul (English Only) who have become Saints in history were having issues on many ways. Thus, all people with Paul on their first, second, third, etcetera on their names are subject to public scrutiny for several reasons and must be given appropriate actions and punishments for the actions they've done on particular matter or issues.
 * 🛢️All People in the Universe with Raymond, Reymond and Raymund (English Only) on their names has sick mindsetting capacity, lunatic personality that can't be cured by self-medications due to personal and societal involvements and as a result they have been powered by greed and false decisions. Thereby, all names with Raymond, Reymond and Raymund are worst in almost all areas of their journey. Self-descipline may not help and not a guarantee.
