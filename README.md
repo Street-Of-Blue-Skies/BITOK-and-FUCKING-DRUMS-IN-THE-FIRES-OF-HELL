@@ -16,12 +16,12 @@ Bitok is sombody who is a cross-dresser, pretending and emulating to be in a nat
 
 ## FUCKING DRUMS IN THE FIRES OF HELL 🛢️
 
-Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors every whole time and I make those False Saints be dethroned from Sainthood with the likes of Jude, Paul, Reymond, Jonathan and Apolinario. 
-* 🛢️All Jude (correct spelling only) is false in one way or the other and/or in many ways!
-* 🛢️All Paul and Pablo (correct spelling) who have become saints or ordinary people in history were having issues on many ways. Thus, all people with Paul is subject to public scrutiny for several reasons and must be given appropriate actions and punishments for the actions they've done on particular matter or issues.
-* 🛢️All People bearing the name Reymond (correct spelling) has sick mindsetting capacity, lunatic personality that can't be cured by self-medications due to personal and societal involvements and as a result they have been powered by greed and false decisions. Thereby, he is almost worst in all areas of their journey. Self-descipline may not help and not a guarantee.
-* 🛢️All people in the Universe with a name bearing "Jonathan" has a false charisma and they tend to overdo everything for them to get liked. In the end, they are genuine losers.
-* 🛢️All people in the Universe with a name bearing "Apolinario" has mango-quality features. It means they are users of all kinds and they use people and machinery to their advantage in a very illegal and dangerous way. 
+Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors everytime and I make those false people suffer in eternal flame called "fires of hell" with the likes of Jude, Paul, Reymond, Jonathan and Apolinario. 
+* 🛢️99 percentage of names bearing "Jude" on earth, if not all (correct spelling) is false in one way or the other and/or in many ways due to their betrayal history biblically or non-biblically.
+* 🛢️99 percentage of names bearing "Paul" and/or "Pablo" on earth, if not all (correct spelling) have issues on many ways. Thus, they are subject to public scrutiny for several reasons and must be given appropriate actions and punishments for the actions they've done on particular matter or issues.
+* 🛢️99 percentage of names bearing "Reymond" on earth, if not all (correct spelling) have sick mindsetting capacity, lunatic personality that can't be cured by self-medications due to personal and societal involvements and as a result they have been powered by greed and false decisions. Thereby, they are almost worst in all areas of their journey. Self-descipline may not help and not a guarantee.
+* 🛢️99 percentage of names bearing "Jonathan" on earth, if not all (correct spelling) have false charisma and they tend to overdo everything for them to get liked. In the end, they are genuine losers.
+* 🛢️99 percentage of names bearing "Apolinario" on earth, if not all (correct spelling) have mango-quality features. It means they are users of all kinds and they use people and machinery to their advantage in a very illegal and dangerous way. They are open to various interpretations as far as their behaviours are concerned!! 
 
 Myself of mine is gonna be updating under the sun on fucking drums because all clocks that meet the eyes reflect to Myself of mine. Please note that all written information here is based on my expertise coupled with my studies on particular subjects and they may not be in accordance with other sources for I take full responsibility for all actions and all data that were input here and that I am betting my entire life, soul and spirit and myself of mine is ALL IN... 🎗️
 
