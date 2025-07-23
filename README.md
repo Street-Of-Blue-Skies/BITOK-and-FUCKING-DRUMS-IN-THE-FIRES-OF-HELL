@@ -16,7 +16,7 @@ Bitok is sombody who is a cross-dresser, pretending and emulating to be in a nat
 
 ## FUCKING DRUMS IN THE FIRES OF HELL 🛢️
 
-Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors everytime and I make those false people suffer in eternal flame called "fires of hell" with the likes of Jude, Paul, Reymond, Jonathan and Apolinario. 
+Myself of mine has been eating breakfast, lunch, supper and in between breaks with traitors everytime and I make those false people suffer in eternal flame called "fires of hell" with the likes of Jude, Paul, Pablo, Reymond, Jonathan and Apolinario. 
 * 🛢️99 percentage of names bearing "Jude" on earth, if not all (correct spelling) is false in one way or the other and/or in many ways due to their betrayal history biblically or non-biblically.
 * 🛢️99 percentage of names bearing "Paul" and/or "Pablo" on earth, if not all (correct spelling) have issues on many ways. Thus, they are subject to public scrutiny for several reasons and must be given appropriate actions and punishments for the actions they've done on particular matter or issues.
 * 🛢️99 percentage of names bearing "Reymond" on earth, if not all (correct spelling) have sick mindsetting capacity, lunatic personality that can't be cured by self-medications due to personal and societal involvements and as a result they have been powered by greed and false decisions. Thereby, they are almost worst in all areas of their journey. Self-descipline may not help and not a guarantee.
